@@ -16,5 +16,7 @@
   "postInstallMessage": "Run: cloudron env --app editor.example.com GITHUB_PERSONAL_ACCESS_TOKEN='ghp_...' GITHUB_OWNER='user' GITHUB_REPO='repo' GITHUB_BRANCH='main'",
   "runtimeDirs": [
     "/app/code/tina/__generated__"
-  ]
+  ],
+  "packagerName": "OrcVole",
+  "packagerUrl": "https://github.com/OrcVole/tinacms-cloudron"
 }
